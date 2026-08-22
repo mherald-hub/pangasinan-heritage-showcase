@@ -1,3 +1,10 @@
+# Pangasinan Heritage Digital Showcase
+
+**Student Name:** [Mherald Alexon A. Palma]
+**Selected Framework:** Vite + React
+
+## Live Website
+https://mherald-hub.github.io/pangasinan-heritage-showcase/
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
